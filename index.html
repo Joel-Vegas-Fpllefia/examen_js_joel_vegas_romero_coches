@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comparador de Cotxes</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+    <div class="container py-5">
+        <h1 class="text-center mb-5">🏎️ Comparador de Cotxes</h1>
+
+        <!-- Sección de controles -->
+        <div class="card mb-4 shadow">
+            <div class="card-body">
+                <!-- Comparador de coches -->
+                <div class="mb-4">
+                    <h5 class="card-title">Comparar Cotxes</h5>
+                    <div class="row g-3 align-items-center">
+                        <div class="col-md-4">
+                            <!-- SELECT DE LOS COCHES 1-->
+                            <select class="form-select" id="cotxe1">
+                               
+                            </select>
+                        </div>
+                        <div class="col-md-1 text-center">
+                            <strong>vs</strong>
+                        </div>
+                        <div class="col-md-4">
+                            <!-- SELECT DE LOS COCHES 2-->
+                            <select class="form-select" id="cotxe2">
+                               
+                            </select>
+                        </div>
+                        <div class="col-md-3">
+                            <!-- BTN DE COMPARAR LOS COCHES -->
+                            <button class="btn btn-primary w-100" id="btnComparar">Comparar</button>
+                        </div>
+                    </div>
+                </div>
+
+                <hr>
+
+                <div>
+                    <h5 class="card-title">Cercar per Potència</h5>
+                    <div class="row g-3">
+                        <div class="col-md-6">
+                            <!-- SELECT DE PONTENCIA  -->
+                            <input type="number" class="form-control" id="potenciaCerca" placeholder="Introdueix potència (CV)" min="0">
+                        </div>
+                        <div class="col-md-3">
+                            <button class="btn btn-success w-100" id="btnCercar">Cercar</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- TABLA DE COMPARACION  (d-none: display : none)-->
+        <div class="alert alert-warning d-none" id="resultadoComparacion" role="alert">
+            <!-- Aquí se mostrará el resultado de la comparación con JS -->
+             
+        </div>
+
+         <!-- LISTADO DE POTENCIA -->
+        <div class="alert alert-warning d-none" id="resultadoPotencia" role="alert">
+            <!-- Aquí se mostrará el resultado de la comparación con JS -->
+             
+        </div>
+
+        <!-- TARJETA DE LOS COCHES -->
+        <div id="targetas_coches" class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+            <!-- TARJETAS -->
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script type="module" src="src/index.js">
+    </script>
+</body>
+</html>
